@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GetWash — Поиск и бронирование автомойки</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="header" id="main-header">
+        <div class="container header__container">
+            <a href="#" class="logo" id="site-logo">GetWash</a>
+            <nav class="nav" id="main-navigation">
+                <a href="#" class="nav__link" id="link-how-to">Как использовать</a>
+                <a href="#" class="nav__link" id="link-partners">Партнерам</a>
+                <a href="#" class="nav__link" id="link-download">Скачать</a>
+                <a href="#" class="nav__link" id="link-reviews">Отзывы</a>
+            </nav>
+            <button class="btn btn--outline" id="btn-header-access">Получить доступ</button>
+        </div>
+    </header>
+
+    <section class="hero" id="hero-section">
+        <div class="container hero__container">
+            <div class="hero__content" id="hero-text-block">
+                <h1 class="hero__title" id="hero-main-title">Поиск ближайшей свободной автомойки и бронирование на удобное время.</h1>
+                <p class="hero__text" id="hero-description">Мы поможем сохранить ваше время для более интересных занятий, чем стоять в очереди.</p>
+                <button class="btn btn--primary" id="btn-hero-access">Получить доступ</button>
+            </div>
+            <div class="hero__images" id="hero-images-block">
+                <img src="Foto1.png" alt="Главный телефон" class="phone-mockup phone-mockup--main-hero" id="hero-phone-single">
+            </div>
+        </div>
+    </section>
+
+    <section class="steps" id="steps-section">
+        <div class="container steps__container">
+            <div class="steps__image-block" id="steps-image-container">
+                <img src="Foto2.png" alt="Телефон в шагах" class="phone-mockup phone-mockup--main" id="steps-phone-center">
+            </div>
+            <div class="steps__content" id="steps-content-block">
+                <h2 class="section-title" id="steps-title">Быстрый старт:</h2>
+                
+                <div class="step-item" id="step-register">
+                    <div class="step-item__icon" id="step-icon-1"></div>
+                    <div class="step-item__text">
+                        <h3>Скачай и зарегистрируйся</h3>
+                        <p>Наше приложение доступно в Apple Store и Google Play</p>
+                    </div>
+                </div>
+
+                <div class="step-item" id="step-find-wash">
+                    <div class="step-item__icon" id="step-icon-2"></div>
+                    <div class="step-item__text">
+                        <h3>Выбери ближайшую автомойку</h3>
+                        <p>Из свободных поблизости или оставь заказ на удобное время</p>
+                    </div>
+                </div>
+
+                <div class="step-item" id="step-services">
+                    <div class="step-item__icon" id="step-icon-3"></div>
+                    <div class="step-item__text">
+                        <h3>Выбери дополнительные услуги</h3>
+                        <p>Можешь их добавить к своему основному заказу</p>
+                    </div>
+                </div>
+
+                <div class="step-item" id="step-pay">
+                    <div class="step-item__icon" id="step-icon-4"></div>
+                    <div class="step-item__text">
+                        <h3>Оплати внутри приложения</h3>
+                        <p>Бесконтактная оплата внутри приложения и прозрачные цены</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners" id="partners-section">
+        <div class="container partners__container">
+            <h2 class="section-title text-center" id="partners-title">Стань нашим партнером и начни зарабатывать:</h2>
+            <p class="partners__subtitle text-center" id="partners-desc">Автоматизируй свой бизнес вместе с нами. Подключись к нашей системе бронирования, чтобы получать новых клиентов и распределить нагрузку равномерно на весь день. Мы предоставляем удобные инструменты для формирования отчетов в несколько кликов и многое другое.</p>
+            
+            <div class="partners__grid" id="partners-cards-grid">
+                <div class="partner-card" id="card-history">
+                    <div class="partner-card__icon" id="card-icon-history"></div>
+                    <p>Просматривайте историю заказа</p>
+                </div>
+                <div class="partner-card" id="card-reports">
+                    <div class="partner-card__icon" id="card-icon-reports"></div>
+                    <p>Создание отчета неделя/месяц/год</p>
+                </div>
+                <div class="partner-card" id="card-feedback">
+                    <div class="partner-card__icon" id="card-icon-feedback"></div>
+                    <p>Обратная связь от клиентов</p>
+                </div>
+                <div class="partner-card" id="card-quality">
+                    <div class="partner-card__icon" id="card-icon-quality"></div>
+                    <p>Контроль качества работы</p>
+                </div>
+                <div class="partner-card" id="card-payment">
+                    <div class="partner-card__icon" id="card-icon-payment"></div>
+                    <p>Бесконтактная оплата работы</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button class="btn btn--primary" id="btn-become-partner">Стать партнером</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="cta-section">
+        <div class="container">
+            <div class="newsletter-block" id="newsletter-container">
+                <h3 id="newsletter-title">Полезная рассылка</h3>
+                <form class="newsletter-form" id="form-newsletter">
+                    <input type="email" placeholder="E-mail" id="input-newsletter-email" required>
+                    <button type="submit" class="btn btn--submit" id="btn-newsletter-submit">Отправить</button>
+                </form>
+            </div>
+
+            <div class="download-block" id="download-container">
+                <div class="download-block__content" id="download-text-block">
+                    <h2 id="download-title">Хватит тратить свое время в очередях</h2>
+                    <p id="download-desc">Приложение скоро будет доступно для бета-тестирования в AppStore и Google Play</p>
+                    <div class="download-buttons" id="download-actions">
+                        <a href="#" class="store-btn store-btn--apple" id="link-store-apple">Доступно в App Store</a>
+                        <a href="#" class="store-btn store-btn--google" id="link-store-google">Доступно в Google Play</a>
+                    </div>
+                </div>
+                <img src="Foto3.png" alt="Телефон в блоке скачивания" class="download-block__image" id="download-phone-image">
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews-section">
+        <div class="container">
+            <h2 class="section-title" id="reviews-main-title">Отзывы о приложении</h2>
+            <div class="review-card" id="main-review-card">
+                <div class="review-card__user" id="review-user-info">
+                    <img src="ava.jpg" alt="John Doe" class="review-card__avatar" id="review-user-avatar">
+                    <div>
+                        <h4 id="review-user-name">John Doe</h4>
+                        <p class="review-card__role" id="review-user-role">Водитель</p>
+                    </div>
+                </div>
+                <p class="review-card__text" id="review-text-content">Таким образом консультация с широким активом влечет за собой процесс внедрения и модернизации направлений прогрессивного развития. Разнообразный и богатый опыт сложившаяся структура организации обеспечивает широкому кругу (специалистов) участие в формировании модели развития.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="main-footer">
+        <div class="container footer__container">
+            <p class="footer__copy" id="footer-copyright">&copy 2001-2022. АО «GetWash», официальный сайт.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
